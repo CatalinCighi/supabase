@@ -59,7 +59,7 @@
     "formik": "^2.2.9",
     "highlightjs-curl": "^1.3.0",
     "input-otp": "^1.2.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lucide-react": "^0.338.0",
     "next-themes": "^0.3.0",
     "openai": "^4.17.0",
